@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="#english">🇬🇧 English</a> · <a href="#česky">🇨🇿 Česky</a>
+  <a href="#english">🇬🇧 English</a> · <a href="#česky">🇨🇿 Česky</a> · <a href="https://hondrazlab.fun">🌐 Website / Web</a> · <a href="https://discord.gg/Asq8dr9Zqz">💬 Discord</a>
 </p>
 
 ---
