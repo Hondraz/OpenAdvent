@@ -1,0 +1,15 @@
+services:
+  openadvent:
+    image: ghcr.io/hondraz/openadvent:latest
+    build: .
+    container_name: openadvent
+    restart: unless-stopped
+    ports:
+      - "8090:8090"
+    environment:
+      PORT: "8090"
+      DATA_DIR: /data
+      # Set to "1" when serving over HTTPS (e.g. behind a reverse proxy).
+      COOKIE_SECURE: "0"
+    volumes:
+      - ./data:/data

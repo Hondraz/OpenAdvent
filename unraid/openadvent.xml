@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Container version="2">
+  <Name>OpenAdvent</Name>
+  <Repository>ghcr.io/hondraz/openadvent:latest</Repository>
+  <Registry>https://ghcr.io</Registry>
+  <Network>bridge</Network>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/Hondraz/OpenAdvent/issues</Support>
+  <Project>https://github.com/Hondraz/OpenAdvent</Project>
+  <Overview>OpenAdvent is a small self-hosted advent calendar. Create a calendar for someone you like, fill each day with a letter, a hiding-place clue, a voucher, a riddle or a photo/video link, and the doors unlock automatically day by day at the time and timezone you choose. Bonus doors live in their own section. The interface is available in English and Czech. On first start, open the WebUI, go to /admin and finish setup with the one-time token printed in the container log (also stored as setup-token.txt in the appdata folder), then set your admin password.&#xD;&#xA;&#xD;&#xA;OpenAdvent je malý self-hosted adventní kalendář. Vytvoř kalendář pro někoho blízkého, naplň každý den dopisem, nápovědou ke schovce, poukazem, hádankou nebo odkazem na fotku/video a políčka se budou sama odemykat den po dni v čase a časovém pásmu, které nastavíš. Bonusová políčka mají vlastní sekci. Rozhraní je v angličtině i češtině. Při prvním spuštění otevři WebUI, jdi na /admin a dokonči nastavení jednorázovým tokenem z logu kontejneru (je i v souboru setup-token.txt v appdata složce), pak si nastav heslo správce.</Overview>
+  <Category>Other:</Category>
+  <WebUI>http://[IP]:[PORT:8090]</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/Hondraz/OpenAdvent/main/unraid/openadvent.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/Hondraz/OpenAdvent/main/icon.svg</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled/>
+  <DonateText/>
+  <DonateLink/>
+  <Description>OpenAdvent is a small self-hosted advent calendar. Create a calendar for someone you like, fill each day with a letter, a hiding-place clue, a voucher, a riddle or a photo/video link, and the doors unlock automatically day by day at the time and timezone you choose. Bonus doors live in their own section. The interface is available in English and Czech. On first start, open the WebUI, go to /admin and finish setup with the one-time token printed in the container log (also stored as setup-token.txt in the appdata folder), then set your admin password.&#xD;&#xA;&#xD;&#xA;OpenAdvent je malý self-hosted adventní kalendář. Vytvoř kalendář pro někoho blízkého, naplň každý den dopisem, nápovědou ke schovce, poukazem, hádankou nebo odkazem na fotku/video a políčka se budou sama odemykat den po dni v čase a časovém pásmu, které nastavíš. Bonusová políčka mají vlastní sekci. Rozhraní je v angličtině i češtině. Při prvním spuštění otevři WebUI, jdi na /admin a dokonči nastavení jednorázovým tokenem z logu kontejneru (je i v souboru setup-token.txt v appdata složce), pak si nastav heslo správce.</Description>
+  <Config Name="WebUI Port" Target="8090" Default="8090" Mode="tcp" Description="Container Port: 8090" Type="Port" Display="always" Required="true" Mask="false">8090</Config>
+  <Config Name="AppData" Target="/data" Default="/mnt/user/appdata/openadvent" Mode="rw" Description="Calendar database and one-time setup token" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/openadvent</Config>
+  <Config Name="COOKIE_SECURE" Target="COOKIE_SECURE" Default="0" Mode="" Description="Set to 1 when serving over HTTPS (reverse proxy), keep 0 for plain HTTP" Type="Variable" Display="always" Required="false" Mask="false">0</Config>
+  <Config Name="PORT" Target="PORT" Default="8090" Mode="" Description="Port inside the container (usually leave as 8090)" Type="Variable" Display="advanced" Required="false" Mask="false">8090</Config>
+  <Config Name="DATA_DIR" Target="DATA_DIR" Default="/data" Mode="" Description="Data directory inside the container (usually leave as /data)" Type="Variable" Display="advanced" Required="false" Mask="false">/data</Config>
+</Container>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAdvent</title>
+<meta name="description" content="OpenAdvent — a self-hosted advent calendar. One small surprise every day.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="snow" aria-hidden="true"></div>
+<header class="topbar">
+  <a class="brand" href="/">
+    <img src="/icon.svg" alt="" width="34" height="34">
+    <span>OpenAdvent</span>
+  </a>
+  <div class="topbar-actions">
+    <div class="lang-switch" role="group" aria-label="Language / Jazyk">
+      <button type="button" data-lang="cs">CZ</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+    <a class="admin-link" href="/admin" id="admin-link">Admin</a>
+  </div>
+</header>
+
+<main id="app" class="container">
+  <p class="loading" id="loading">…</p>
+</main>
+
+<div id="modal-root"></div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<footer class="footer">
+  <span>🎄 OpenAdvent</span>
+  <span class="footer-sep">·</span>
+  <span id="footer-text"></span>
+</footer>
+
+<script src="/app.js" defer></script>
+</body>
+</html>

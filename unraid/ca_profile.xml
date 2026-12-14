@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommunityApplications>
+  <Profile>OpenAdvent is a small self-hosted advent calendar: one surprise door per day — a letter, a hiding-place clue, a voucher, a riddle or a photo/video link — unlocking automatically at the time and timezone you choose, with bonus doors in their own section. English and Czech interface. OpenAdvent je malý self-hosted adventní kalendář: každý den jedno překvapení — dopis, nápověda ke schovce, poukaz, hádanka nebo odkaz na fotku/video — odemyká se automaticky v nastaveném čase a časovém pásmu, bonusová políčka mají vlastní sekci. Rozhraní v angličtině i češtině.</Profile>
+  <Icon>https://raw.githubusercontent.com/Hondraz/OpenAdvent/main/icon.svg</Icon>
+  <WebPage>https://github.com/Hondraz/OpenAdvent</WebPage>
+  <Forum>https://github.com/Hondraz/OpenAdvent/issues</Forum>
+</CommunityApplications>
